@@ -1,0 +1,17 @@
+{
+  "name": "modern-print-calculator",
+  "version": "1.0.0",
+  "description": "Large Format Price Calculator and Sales Tracker",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "author": "Modern Print and IT Solutions",
+  "license": "ISC"
+}
